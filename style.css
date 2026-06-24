@@ -1,0 +1,15 @@
+.one{
+    color: red;
+}
+.two{
+    color: blue;
+}
+#one{
+    color: red;
+}
+#two{
+    color: blue;
+}
+*{
+    color: red;
+}
